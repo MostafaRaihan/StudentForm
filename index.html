@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Registration | Mostafa Raihan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        body {
+        background: linear-gradient(140deg, #00ffff ,#bf00ff , #ff69bf);
+        }
+        .form-card {
+        max-width: 700px;
+        margin: 50px auto;
+        padding: 30px;
+        background-color: #fff;
+        border-radius: 12px;
+        box-shadow: 0 0px 25px black;
+        }
+        .form-card h4 {
+        text-align: center;
+        padding: 15px;
+        background-color:#212529;
+        color:white;
+        }
+        fieldset {
+        border: 1px solid #dee2e6;
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 20px;
+        }
+        legend {
+        width: auto;
+        padding: 0 10px;
+        font-size: 18px;
+        font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-card">
+    <h4>Student Registration Form</h4>
+    <form>
+        <!-- Personal Info -->
+        <fieldset>
+            <div class="mb-3">
+            <label for="studentName" class="form-label">Student Name*</label>
+            <input type="text" id="studentName" class="form-control" placeholder="Enter your name" required>
+            </div>
+
+            <div class="mb-3">
+            <label for="fatherName" class="form-label">Father's Name*</label>
+            <input type="text" id="fatherName" class="form-control" placeholder="Enter father's name" required>
+            </div>
+
+            <div class="mb-3">
+            <label for="motherName" class="form-label">Mother's Name*</label>
+            <input type="text" id="motherName" class="form-control" placeholder="Enter mother's name" required>
+            </div>
+
+            <div class="mb-3">
+            <label for="district" class="form-label">District</label>
+            <select id="district" class="form-select" required>
+            <option>-- Select One --</option>
+            <option>Bandarban</option>
+            <option>Barguna</option>
+            <option>Barisal</option>
+            <option>Bhola</option>
+            <option>Bogra</option>
+            <option>Brahmanbaria</option>
+            <option>Chandpur</option>
+            <option>Chapai Nawabganj</option>
+            <option>Chattogram</option>
+            <option>Chuadanga</option>
+            <option>Comilla</option>
+            <option>Cox's Bazar</option>
+            <option>Dhaka</option>
+            <option>Dinajpur</option>
+            <option>Faridpur</option>
+            <option>Feni</option>
+            <option>Gaibandha</option>
+            <option>Gazipur</option>
+            <option>Gopalganj</option>
+            <option>Habiganj</option>
+            <option>Jamalpur</option>
+            <option>Jashore</option>
+            <option>Jhalokati</option>
+            <option>Jhenaidah</option>
+            <option>Joypurhat</option>
+            <option>Khagrachari</option>
+            <option>Khulna</option>
+            <option>Kishoreganj</option>
+            <option>Kurigram</option>
+            <option>Kushtia</option>
+            <option>Lakshmipur</option>
+            <option>Lalmonirhat</option>
+            <option>Madaripur</option>
+            <option>Magura</option>
+            <option>Manikganj</option>
+            <option>Meherpur</option>
+            <option>Moulvibazar</option>
+            <option>Munshiganj</option>
+            <option>Mymensingh</option>
+            <option>Naogaon</option>
+            <option>Narail</option>
+            <option>Narayanganj</option>
+            <option>Narsingdi</option>
+            <option>Natore</option>
+            <option>Netrokona</option>
+            <option>Nilphamari</option>
+            <option>Noakhali</option>
+            <option>Pabna</option>
+            <option>Panchagarh</option>
+            <option>Patukhali</option>
+            <option>Pirojpur</option>
+            <option>Rajbari</option>
+            <option>Rajshahi</option>
+            <option>Rangamati</option>
+            <option>Rangpur</option>
+            <option>Satkhira</option>
+            <option>Shariatpur</option>
+            <option>Sherpur</option>
+            <option>Sirajganj</option>
+            <option>Sunamganj</option>
+            <option>Sylhet</option>
+            <option>Tangail</option>
+            <option>Thakurgaon</option>
+            </select>
+        </div>
+        <div class="mb-3">
+        <label for="img" class="form-label">Your Photo here*</label>
+        <input class="form-control" type="file" id="img" accept="image/*" required>
+        <small class="text-muted">Upload your photo (jpg, png, max 2MB)</small>
+        </div>
+
+        </fieldset>
+
+        <fieldset>
+            <div class="mb-3">
+            <label for="institute" class="form-label">Institute Name*</label>
+            <input type="text" id="institute" class="form-control" placeholder="Enter institute name" required>
+            </div>
+
+            <div class="mb-3">
+            <label for="studentId" class="form-label">Your ID No.*</label>
+            <input type="text" id="studentId" class="form-control" placeholder="Enter ID here" required>
+            </div>
+
+            <div class="mb-3">
+            <label for="technology" class="form-label">Technology*</label>
+            <select id="technology" class="form-select" required>
+            <option value="">-- Select One --</option>
+            <option value="CST">Computer Science and Technology</option>
+            <option value="Civil">Civil Technology</option>
+            <option value="Electrical">Electrical Technology</option>
+            <option value="Electronics">Electronics Technology</option>
+            <option value="Architecture">Architecture Technology</option>
+            <option value="Mechanical">Mechanical Technology</option>
+            <option value="Textile">Textile Technology</option>
+            <option value="Marine">Marine Technology</option>
+            <option value="Automobile">Automobile Technology</option>
+            <option value="Chemical">Chemical Technology</option>
+            <option value="Power">Power Technology</option>
+            <option value="Food">Food Technology</option>
+            <option value="Telecommunication">Telecommunication Technology</option>
+            </select>
+
+        </div>
+        </fieldset>
+        <!-- Date of Birth & Gender -->
+        <fieldset>
+        <div class="row mb-3">
+            <label class="form-label">Date of Birth*</label>
+            <div class="col">
+            <select class="form-select" required>
+            <option value="">Day</option>
+            <!-- 1-31 -->
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>           
+            <option>10</option>
+            <option>11</option>
+            <option>12</option>
+            <option>13</option>
+            <option>14</option>
+            <option>15</option>
+            <option>16</option>
+            <option>17</option>
+            <option>18</option>
+            <option>19</option>
+            <option>20</option>
+            <option>21</option>
+            <option>22</option>
+            <option>23</option>
+            <option>24</option>
+            <option>25</option>
+            <option>26</option>
+            <option>27</option>
+            <option>28</option>
+            <option>29</option>
+            <option>30</option>
+            <option>31</option>
+            </select>
+        </div>
+        <div class="col">
+            <select class="form-select" required>
+                <option value="">Month</option>
+                <option>January</option>
+                <option>February</option>
+                <option>March</option>
+                <option>April</option>
+                <option>May</option>
+                <option>June</option>
+                <option>July</option>
+                <option>August</option>
+                <option>September</option>
+                <option>October</option>
+                <option>November</option>
+                <option>December</option>
+            </select>
+        </div>
+        <div class="col">
+        <select class="form-select" required>
+            <option value="">Year</option>
+            <!-- 1960-2025 -->
+            <option>1960</option>
+            <option>1961</option>
+            <option>1962</option>
+            <option>1963</option>
+            <option>1964</option>
+            <option>1965</option>
+            <option>1966</option>
+            <option>1967</option>
+            <option>1968</option>
+            <option>1969</option>
+            <option>1970</option>
+            <option>1971</option>
+            <option>1972</option>
+            <option>1973</option>
+            <option>1974</option>
+            <option>1975</option>
+            <option>1976</option>
+            <option>1977</option>
+            <option>1978</option>
+            <option>1979</option>
+            <option>1980</option>
+            <option>1981</option>
+            <option>1982</option>
+            <option>1983</option>
+            <option>1984</option>
+            <option>1985</option>
+            <option>1986</option>
+            <option>1987</option>
+            <option>1988</option>
+            <option>1989</option>
+            <option>1990</option>
+            <option>1991</option>
+            <option>1992</option>
+            <option>1993</option>
+            <option>1994</option>
+            <option>1995</option>
+            <option>1996</option>
+            <option>1997</option>
+            <option>1998</option>
+            <option>1999</option>
+            <option>2000</option>
+            <option>2001</option>
+            <option>2002</option>
+            <option>2003</option>
+            <option>2004</option>
+            <option>2005</option>
+            <option>2006</option>
+            <option>2007</option>
+            <option>2008</option>
+            <option>2009</option>
+            <option>2010</option>
+            <option>2011</option>
+            <option>2012</option>
+            <option>2013</option>
+            <option>2014</option>
+            <option>2015</option>
+            <option>2016</option>
+            <option>2017</option>
+            <option>2018</option>
+            <option>2019</option>
+            <option>2020</option>
+            <option>2021</option>
+            <option>2022</option>
+            <option>2023</option>
+            <option>2024</option>
+            <option>2025</option>
+            </select>
+        </div>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Gender*</label><br>
+            <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="gender" id="male" value="Male" required>
+            <label class="form-check-label" for="male">Male</label>
+        </div>
+        <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="gender" id="female" value="Female" required>
+            <label class="form-check-label" for="female">Female</label>
+        </div>
+        </div>
+        </fieldset>
+
+        <!-- Contact Info -->
+        <fieldset>
+            <div class="mb-3">
+            <label for="email" class="form-label">Email Address*</label>
+            <input type="email" id="email" class="form-control" placeholder="example@gmail.com" required>
+            </div>
+
+            <div class="mb-3">
+            <label for="phone" class="form-label">Phone Number*</label>
+            <input type="tel" id="phone" class="form-control" placeholder="+8801XXXXXXXXX" required>
+            </div>
+
+            <div class="mb-3">
+            <label for="phone" class="form-label">Present Address*</label>
+            <input type="text" id="text" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+            <label for="phone" class="form-label">Permanent Address*</label>
+            <input type="text" id="text" class="form-control" required>
+            </div>
+        </fieldset>
+            <div class="d-flex justify-content-between mt-3">
+            <button type="reset" class="btn btn-dark w-50 me-3">Reset</button>
+            <button type="submit" class="btn btn-dark w-50">Submit</button>
+            </div>
+        </form>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3 d-flex justify-content-center align-items-center">
+    <div class="container">
+        <p class="mb-0">&copy; 2025 Mostafa Raihan. All Rights Reserved.</p>
+    </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
